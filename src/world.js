@@ -41,7 +41,7 @@ function roomTexture(low) {
   const wrap = f => { for (const o of [-w, 0, w]) { g.save(); g.translate(o, 0); f(); g.restore(); } };
   const glow = (a, e, R0, col) => wrap(() => { const x = X(a), y = Y(e), q = g.createRadialGradient(x, y, 0, x, y, R0 * D); q.addColorStop(0, col); q.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = q; g.fillRect(x - R0 * D, y - R0 * D, 2 * R0 * D, 2 * R0 * D); });
   const box = (a0, e1, a1, e0, col) => { g.fillStyle = col; g.fillRect(X(a0), Y(e1), X(a1) - X(a0), Y(e0) - Y(e1)); };
-  const wall = g.createLinearGradient(0, 0, 0, h); wall.addColorStop(0, '#2a1a22'); wall.addColorStop(.25, '#472a2b'); wall.addColorStop(.46, '#6b4034'); wall.addColorStop(.5, '#4a2a22'); wall.addColorStop(.56, '#2a1613'); wall.addColorStop(1, '#130a0a'); g.fillStyle = wall; g.fillRect(0, 0, w, h);
+  const wall = g.createLinearGradient(0, 0, 0, h); wall.addColorStop(0, '#2a1a22'); wall.addColorStop(.25, '#472a2b'); wall.addColorStop(.46, '#6b4034'); wall.addColorStop(.5, '#4a2a22'); wall.addColorStop(.56, '#2a1613'); wall.addColorStop(.75, '#4b2a1c'); wall.addColorStop(1, '#6a3f29'); g.fillStyle = wall; g.fillRect(0, 0, w, h);
   for (let i = 0; i < 360; i += 9) { g.fillStyle = 'rgba(255,190,130,.05)'; g.fillRect(X(i - 180), Y(70), 4 * D, Y(4) - Y(70)); }
   glow(LAMP[0], LAMP[1], 100, 'rgba(255,160,80,.62)'); glow(-48, 38, 60, 'rgba(120,150,235,.4)');
   // window, moon, cat
