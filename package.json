@@ -1,0 +1,1 @@
+{"name":"desert-on-a-drum","version":"1.0.0","type":"module","private":true,"dependencies":{"three":"^0.188.0"},"devDependencies":{"esbuild":"^0.28.2","iwer":"^2.10.0"}}

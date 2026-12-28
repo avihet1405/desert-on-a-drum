@@ -1,0 +1,2 @@
+globalThis.window={}; const {pitch}=await import('../src/audio.js'); import assert from 'assert';
+for(const f of [82,98,156.1,209.3,260,343,440,600]){const b=new Float32Array(2048).map((_,i)=>{const t=i/48000*2*Math.PI*f;return .1*Math.sin(t)+.09*Math.sin(2*t+.5)+.05*Math.sin(3*t+1)+.01*(Math.random()-.5);});const p=pitch(b,48000);assert(p&&Math.abs(Math.log2(p.freq/f))*1200<12,f+' '+p?.freq);} assert(!pitch(new Float32Array(2048).map(()=>Math.random()*.2-.1),48000)); console.log('pitch ok');
